@@ -1,0 +1,16 @@
+{
+  "reactive": {
+    "breach_count": 4,
+    "breach_rate_pct": 0.47,
+    "avg_provisioned_capacity_mbps": 638.5,
+    "scale_up_events": 27,
+    "scale_down_events": 24
+  },
+  "proactive_lstm_driven": {
+    "breach_count": 0,
+    "breach_rate_pct": 0.0,
+    "avg_provisioned_capacity_mbps": 677.9,
+    "scale_up_events": 30,
+    "scale_down_events": 27
+  }
+}
